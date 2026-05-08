@@ -1,0 +1,7 @@
+date,type,amount,merchant,description
+2026-05-01,EXPENSE,28.50,Starbucks,coffee breakfast
+2026-05-01,EXPENSE,28.50,Starbucks,duplicate from payment platform
+2026-05-02,EXPENSE,68.00,Didi,airport ride
+2026-05-03,EXPENSE,199.00,JD,keyboard shopping
+2026-05-04,INCOME,15000.00,Payroll,monthly salary
+2026-05-05,EXPENSE,45.00,Unknown Merchant,
