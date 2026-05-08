@@ -16,6 +16,10 @@ data class ParsedRecord(
     val parsedType: TransactionType? = null,
     val status: ParsedRecordStatus = ParsedRecordStatus.PENDING,
     val matchedTransactionId: UUID? = null,
+    val suggestedCategoryId: UUID? = null,
+    val suggestedCategoryConfidence: Float? = null,
+    val duplicateGroupKey: String? = null,
+    val duplicateReason: String? = null,
     val errorMessage: String? = null,
     val createdAt: Instant = Instant.now(),
 )
